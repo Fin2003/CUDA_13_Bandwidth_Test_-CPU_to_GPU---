@@ -69,10 +69,8 @@ $ccbin = "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tool
 
 ---
 **⭐ 如果喜欢的话麻烦点一个star，我在找实习，对我十分重要**
-[![GitHub stars](https://img.shields.io/github/stars/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---?style=social&label=Star)](https://github.com/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---)
-[![GitHub forks](https://img.shields.io/github/forks/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---?style=social&label=Fork)](https://github.com/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---/fork)
-[![GitHub watchers](https://img.shields.io/github/watchers/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---?style=social&label=Watch)](https://github.com/Fin2003/CUDA_13_Bandwidth_Test_-CPU_to_GPU---)
 
+[![Star History Chart](https://api.star-history.com/svg?repos=Fin2003/CUDA_13_Bandwidth_Test_CPU_to_GPU&type=Date)](https://www.star-history.com/#Fin2003/CUDA_13_Bandwidth_Test_CPU_to_GPU&Date)
 
 
 
