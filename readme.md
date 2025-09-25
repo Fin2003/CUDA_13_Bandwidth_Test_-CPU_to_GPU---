@@ -1,5 +1,5 @@
 这是一个小工具，用来测试你的cpu和gpu直接的带宽速度
-
+A program based on cuda13 for testing graphics card and cpu bandwidth on windows
 
 如何使用:
 
