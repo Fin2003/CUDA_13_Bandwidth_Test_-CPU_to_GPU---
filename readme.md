@@ -1,4 +1,5 @@
 这是一个小工具，用来测试你的cpu和gpu直接的带宽速度
+
 A program based on cuda13 for testing graphics card and cpu bandwidth on windows
 
 如何使用:
@@ -69,8 +70,7 @@ $ccbin = "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tool
 
 ---
 **⭐ 如果喜欢的话麻烦点一个star，我在找实习，对我十分重要**
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Fin2003/CUDA_13_Bandwidth_Test_CPU_to_GPU&type=Date)](https://www.star-history.com/#Fin2003/CUDA_13_Bandwidth_Test_CPU_to_GPU&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Fin2003/Bandwidth_Test_CPU2GPU&type=Date)](https://www.star-history.com/#Fin2003/Bandwidth_Test_CPU2GPU&Date)
 
 
 
